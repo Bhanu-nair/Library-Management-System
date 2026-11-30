@@ -207,7 +207,13 @@ I compared the project requirements with the actual code. Here is the honest pic
 
  👤 Author
 
-Bhanu Nair, [@Bhanu-nair](https://github.com/Bhanu-nair)
+Bhanu A Nair
+
+B.Tech Electronics and Communication Engineering Graduate (Minor in Computer Science)
+
+LinkedIn: www.linkedin.com/in/bhanu-a-nair
+GitHub: https://github.com/Bhanu-nair
+Email : bhanuanair23@gmail.com
 
 Built to practise linked lists, file handling and date calculations in C.
 
