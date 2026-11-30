@@ -120,20 +120,6 @@ Displays: Book ID, Book Title, User ID, User Name, Issue Date, Due Date, Return 
 | Return Date | Actual return date |
 | Fine Amount | Late return fine |
 
-## 9. Data Storage
 
-| File | Content |
-|------|---------|
-| `books.txt` | Stores all book details |
-| `issues.txt` | Stores issue and return history |
 
-Data is loaded from these files when the program starts and written back when **Save** is chosen.
 
-## 10. Improvements Implemented
-
-- **Data structure:** `struct Book` and `struct Issue`, stored in doubly linked lists
-- **Login system:** admin login (default `admin` / `admin123`)
-- **Better search:** partial and case-insensitive search by name and author
-- **Input validation:** no negative quantity, no duplicate Book ID, wrong IDs handled with clear messages
-- **File handling:** data is kept after the program closes
-- **User-friendly interface:** clear success and failure messages, and a prompt to save on exit
